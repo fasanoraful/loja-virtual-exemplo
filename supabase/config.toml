@@ -1,0 +1,13 @@
+project_id = "xsbaeakapvfxefyrmemk"
+
+[functions.create-stripe-checkout]
+verify_jwt = false
+
+[functions.create-mercadopago-checkout]
+verify_jwt = false
+
+[functions.create-pagseguro-checkout]
+verify_jwt = false
+
+[functions.calculate-shipping]
+verify_jwt = false
